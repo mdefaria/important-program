@@ -1,0 +1,102 @@
+.venv/
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# Data files
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/*.csv
+data/*.tsv
+data/*.parquet
+data/*.feather
+data/*.xls*
+data/*.json
+data/*.h5
+data/*.pkl
+
+# Logs
+*.log
+
+# MacOS
+.DS_Store
+
+# Shell history
+.bash_history
+.zsh_history
+
+# Env files
+.env
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
